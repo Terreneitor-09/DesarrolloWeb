@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cuadro-contenido{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: 100px 500px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    min-width: 500px;
+    max-width: 700px;
+    overflow: hidden;
+}
+
+.contenido-cuadro p{
+    word-wrap: break-word;
+}
+
+.contenido-cuadro img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+    border-radius: 15px;
+    width: 480px;
+}
